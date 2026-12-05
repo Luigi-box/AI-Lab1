@@ -211,7 +211,8 @@ public class ThirdPersonCube : MonoBehaviour
         }
         else
         {
-            _verticalVelocity = -8.9f;
+            //_verticalVelocity = -8.9f;
+            _verticalVelocity = 0.0f;
         }
     }
     private static float ClampAngle(float lfAngle, float lfMin, float lfMax)
